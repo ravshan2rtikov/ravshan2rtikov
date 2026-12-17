@@ -1,7 +1,3 @@
-# 💫 About Me:
-🔭 Currently studying CS50 from Harvard<br>🐧 Learning Linux, hardware and networking basics<br>📚 Reading handful of books on DevOps and Agile<br>⚡ Fun fact: 1 year ago this time I was working at Hermes in Dubai
-
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ravsh2n) [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/ravshanartikov) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ravsh2n)  [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@ravsh2n) 
 
